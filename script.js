@@ -376,7 +376,8 @@ function renderOrderProgress() {
 }
 
 // Submit Pre-Order
-orderForm.addEventListener("submit", function () {
+orderForm.addEventListener("submit", function (e) {
+    e.preventDefault();
     const nameInput = document.getElementById("studentName");
     const notesInput = document.getElementById("pickupNotes");
 
